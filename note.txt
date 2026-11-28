@@ -1,0 +1,132 @@
+// import React, { useState } from "react";
+
+// const App = ()=> {
+// const [number, setnumber] = useState(20)
+// const [namee, setnamee] = useState("Ayomide")
+
+// const incNum =()=> {
+//   setnumber(number+1)
+// }
+
+// return (
+//   <div>
+//     <button onClick ={incNum} className="btn btn-dark"><h1>{number}</h1></button>
+//     <button onClick={() => setnamee("Emmanuel")} className="btn btn-dark"><h1>{namee}</h1></button>
+//   </div>
+// )
+// }
+
+// export default App
+
+// xcc
+
+// import React from 'react'
+
+// const App = () => {
+//   return (
+//     <div>
+//       <h1>Register Page</h1>
+
+//       <div>
+//         <input type="text" placeholder='First Name' /> <br />
+//         <input type="email" placeholder='Email' /> <br />
+//         <input type="password" placeholder='Password' /><br />
+//         <button>Register</button>
+//       </div>
+//     </div>
+//   )
+// }
+
+// import React from 'react'
+// import { useState } from 'react'
+// import DisplayProducts from './components/DisplayProducts'
+// import FirstClass from './components/FirstClass'
+// import AddProducts from './components/AddProducts'
+// import Buttons from './components/Buttons'
+// import Clickme from './components/Clickme'
+
+// const App = (name) => {
+
+//   const [prodImage, setprodImage] = useState("");
+//   const [prodName, setprodName] = useState("");
+//   const [prodPrice, setprodPrice] = useState(0)
+//   const [prodQuan, setprodQuan] = useState(0)
+//   const [allProduct, setallProduct] = useState([])
+
+//   // const prod=(e)=>{
+//   //   console.log(e.target.value)
+//   // }
+
+//   let products = {
+//     prodImage,
+//     prodName,
+//     prodPrice,
+//     prodQuan,
+//   }
+
+//   const submitProd = () => {
+
+//     setallProduct([...allProduct, products])
+//   }
+
+
+//   return (
+//     <>
+//       <AddProducts />
+//       <DisplayProducts />
+//       <FirstClass />
+//       <Clickme name={'Subscribe'} />
+//       <Clickme name={'joy'} /> <br />
+
+//       <input type="url" placeholder='enter prod url' onChange={(e) => setprodImage(e.target.value)} />
+//       <input type="text" placeholder='enter prod Name' onChange={(e) => setprodName(e.target.value)} />
+//       <input type="number" placeholder='enter prod price' onChange={(e) => setprodPrice(e.target.value)} />
+//       <input type="number" placeholder='enter prod quantity' onChange={(e) => setprodQuan(e.target.value)} />
+//       <button onClick={() => submitProd(console.log(allProduct))}>Publish</button>
+
+
+//       {allProduct.map((product, index) => (
+
+//         <div key={index}>
+
+//           <img src={product.prodImage} alt="prodimg" />
+//           <h3>{product.prodName}</h3>
+//           <p>Price: {product.prodPrice}</p>
+//           <p>Quantity: {product.prodQuan}</p>
+//         </div>
+
+
+//       ))}
+
+
+//     </>
+
+
+//   )
+// }
+
+// export default App
+
+
+
+// export default App
+
+
+
+
+import React from 'react'
+import ProductAdd from './components/ProductAdd'
+
+const App = () => {
+  return (
+    <>
+    <ProductAdd/>
+    
+    
+    
+    </>
+  )
+}
+
+export default App
+
