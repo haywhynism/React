@@ -8,6 +8,7 @@ pnpm-debug.log*
 lerna-debug.log*
 
 *.atlas-credentials.env
+.env
 node_modules
 dist
 dist-ssr
