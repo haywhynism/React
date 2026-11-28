@@ -6,6 +6,7 @@ import Nav from './components/Nav'
 import Notfound from './pages/Notfound'
 import Profile from './pages/Profile'
 import Effect from './pages/Effect'
+import Formik from './pages/Formik'
 
 const App = () => {
   return (
@@ -18,6 +19,7 @@ const App = () => {
       <Route path='/contact' element={<Navigate to='/sp-contact'/>}></Route>
       <Route path='/profile/:username' element={<Profile/>}></Route>
       <Route path='/call' element={<Effect/>}></Route>
+      <Route path='/form' element={<Formik/>}></Route>
       <Route path='*' element={<Notfound/>}></Route>
     </Routes>
     

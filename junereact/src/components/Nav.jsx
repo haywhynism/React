@@ -21,6 +21,10 @@ const Nav = () => {
                             <li className="nav-item">
                                 <Link to='/sp-contact' className="nav-link">Contact</Link>
                             </li>
+                            <li className="nav-item">
+                                <Link to='/call' className="nav-link">Shop</Link>
+                            </li>
+                            
                         </ul>
                         <form className="d-flex" role="search">
                             <input className="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
