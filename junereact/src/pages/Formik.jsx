@@ -6,13 +6,11 @@ import * as yup from 'yup'
 const Formik = () => {
 
     const formik = useFormik({
-
         initialValues: {
             firstname: '',
             lastname: '',
             email: '',
             password: '',
-
         },
 
         onSubmit: (values) => {
@@ -30,10 +28,6 @@ const Formik = () => {
     // console.log(formik.values)
     // console.log(formik.errors)
     console.log(formik.touched)
-
-
-
-
 
     return (
         <div>
